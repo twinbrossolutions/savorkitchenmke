@@ -30,7 +30,7 @@
     "presentation": "Half tray"
   },
   {
-    "slug": "chicken-kebab",
+    "slug": "chicken-kebab-light",
     "name": "Chicken Kebab",
     "type": "AI-generated illustration",
     "presentation": "Half tray"
@@ -42,7 +42,7 @@
     "presentation": "Half tray"
   },
   {
-    "slug": "russian-salad",
+    "slug": "russian-salad-macaroni",
     "name": "Russian Salad",
     "type": "AI-generated illustration",
     "presentation": "Half tray"
@@ -54,8 +54,8 @@
     "presentation": "Half tray"
   },
   {
-    "slug": "cherry-crunch",
-    "name": "Cherry Crunch",
+    "slug": "fig-fruit-cream",
+    "name": "Fig & Fruit Crunch",
     "type": "AI-generated illustration",
     "presentation": "Half tray"
   }

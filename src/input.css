@@ -126,8 +126,8 @@
  #menu .dish{grid-template-columns:minmax(0,1fr);gap:7px;padding:22px 0}
  #menu .dish h3{grid-column:1;grid-row:1;font-size:22px;line-height:1.25;overflow-wrap:normal}
  #menu .dish p{grid-column:1;grid-row:2;line-height:1.6}
- #menu .menu-price{grid-column:1;grid-row:3;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;width:100%;margin-top:7px;align-self:start;text-align:left;white-space:normal;font-size:13px!important;font-weight:400;line-height:1.5;color:#756657}
- #menu .menu-price span{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+ #menu .menu-price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;margin-top:7px;align-self:start;text-align:left;white-space:normal;font-size:13px!important;font-weight:400;line-height:1.5;color:#756657}
+ #menu .menu-price span{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
  #menu .menu-price b{font-size:16px;color:var(--red,#a53825);font-weight:700;font-variant-numeric:tabular-nums}
 }
 
@@ -157,7 +157,7 @@
   .mobile-pay{background:transparent;color:var(--red);border:1px solid var(--red)}
   .mobile-actions a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 }
-@media(hover:hover){.mobile-message:hover{background:#7b2519}.mobile-pay:hover{background:#a5342410}}
+@media(hover:hover){.mobile-message:hover{background:#7b2519}.mobile-pay:hover{background:#b9472b;color:#fff}}
 
 /* Each dish carries its own photo beside its name, description and tray prices. */
 #menu .dish{align-content:start;grid-template-columns:minmax(0,1fr) auto}
