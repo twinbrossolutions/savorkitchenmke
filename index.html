@@ -101,13 +101,8 @@
   <div class="demo">Homemade in Milwaukee. Made to share.</div>
   <header>
     <div class="wrap nav"><a class="logo" href="#main" aria-label="Savor Kitchen MKE home"><img
-          src="assets/img/savor-kitchen-mke-logo.svg?v=6" alt="Savor Kitchen MKE" width="880" height="260"></a><button
-        class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button"
-        aria-label="Toggle navigation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
-          stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-          <path d="M4 6h16M4 12h16M4 18h16" />
-        </svg></button>
-      <nav id="navigation"><a href="#story">Why Choose Us</a><a href="#menu">Our menu</a></nav><a class="header-instagram" href="https://www.instagram.com/savorkitchenmke/" target="_blank" rel="noopener noreferrer" aria-label="Follow @savorkitchenmke on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a class="btn" href="https://www.instagram.com/savorkitchenmke/" target="_blank" rel="noopener noreferrer" aria-label="Open Savor Kitchen MKE on Instagram and tap Message to order (opens in a new tab)">Message to Order &#8599;</a><a class="header-pay" href="/pay" target="_blank" rel="noopener noreferrer" aria-label="Pay for your confirmed order with Square (opens in a new tab)">Pay <span aria-hidden="true">&#8599;</span></a>
+          src="assets/img/savor-kitchen-mke-logo.svg?v=6" alt="Savor Kitchen MKE" width="880" height="260"></a>
+      <nav id="navigation" aria-label="Food menus"><button class="menu-close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><a href="#daily-menu">Weekly Menu</a><a href="#menu">Catering Trays</a></nav><a class="header-instagram" href="https://www.instagram.com/savorkitchenmke/" target="_blank" rel="noopener noreferrer" aria-label="Follow @savorkitchenmke on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><defs><linearGradient id="instagram-brand" x1="2" y1="22" x2="22" y2="2" gradientUnits="userSpaceOnUse"><stop stop-color="#feda75"/><stop offset=".3" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset=".8" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="1" y="1" width="22" height="22" rx="6" fill="url(#instagram-brand)"/><rect x="5" y="5" width="14" height="14" rx="4" stroke="white" stroke-width="1.6"/><circle cx="12" cy="12" r="3.4" stroke="white" stroke-width="1.6"/><circle cx="16.7" cy="7.4" r="1" fill="white"/></svg></a><a class="btn" href="https://www.instagram.com/savorkitchenmke/" target="_blank" rel="noopener noreferrer" aria-label="Open Savor Kitchen MKE on Instagram and tap Message to order (opens in a new tab)">Message to Order &#8599;</a><a class="header-pay" href="/pay" target="_blank" rel="noopener noreferrer" aria-label="Pay for your confirmed order with Square (opens in a new tab)">Pay <span aria-hidden="true">&#8599;</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button" aria-label="Open food menu links"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     </div>
   </header>
   <main id="main">
@@ -116,9 +111,8 @@
       <div class="wrap">
         <p class="eyebrow">Homemade Pakistani food in Milwaukee</p>
         <h1>Homemade with Love.<br><em>Savored with Joy.</em></h1>
-        <p class="hero-copy">Biryani, pulao, and your favorite mains in trays. Add a fresh salad and a Pakistani-style
-          dessert, and bring everyone together.</p>
-        <div class="hero-actions"><a class="btn" href="#menu">Explore the menu &#8599;</a></div>
+        <p class="hero-copy">One homemade dish each day, available as single servings for pickup. Planning a gathering? Order catering trays in advance.</p>
+        <div class="hero-actions"><a class="btn" href="#daily-menu">Explore the menu &#8599;</a></div>
       </div>
       <div class="ribbon"><span>Something delicious</span><i aria-hidden="true">&#10022;</i><span>A familiar
           welcome</span><i aria-hidden="true">&#10022;</i><span>Made for sharing</span></div>
@@ -133,16 +127,64 @@
           <h2>The comfort of<br>homemade food.</h2>
           <p>Homemade means food with a personal touch: familiar Pakistani flavors, comforting dishes, and the care you want in a meal shared with family.</p>
           <p>From fragrant biryani and pulao to palak paneer and Pakistani desserts, we bring the warmth of a home kitchen to your table in Milwaukee. Our half and full trays make family dinners, celebrations, and catering easy to share.</p>
-          <a href="#menu">View the full menu &#8599;</a>
+          <a href="#daily-menu">View the full menu &#8599;</a>
+        </div>
+      </div>
+    </section>
+    <section id="daily-menu" aria-labelledby="daily-heading">
+      <div class="wrap">
+        <div class="daily-intro">
+          <div><p class="eyebrow">02 / Daily single servings</p><h2 id="daily-heading">Your week, homemade.</h2></div>
+          <p>One dish on weekdays, two choices on weekends. Single servings for same-day pickup, available until sold out.</p>
+        </div>
+        <p class="daily-label"><span aria-hidden="true"></span> Weekly single-serving menu</p>
+        <ul class="daily-cards" aria-label="Weekly single-serving menu">
+          <li class="daily-card">
+            <p class="daily-card-day">Monday</p>
+            <img class="daily-photo" src="assets/img/daily/chicken-pulao.webp" alt="Illustrative Chicken Pulao in a rectangular black single-serving tray" width="320" height="320" loading="lazy" decoding="async"><h3>Chicken Pulao</h3>
+            <p class="daily-price"><strong>$12</strong><span>per serving</span></p>
+          </li>
+          <li class="daily-card">
+            <p class="daily-card-day">Tuesday</p>
+            <img class="daily-photo" src="assets/img/daily/palak-paneer.webp" alt="Illustrative Palak Paneer with Rice in a rectangular black single-serving tray" width="320" height="320" loading="lazy" decoding="async"><h3>Palak Paneer with Rice</h3>
+            <p class="daily-price"><strong>$12</strong><span>per serving</span></p>
+          </li>
+          <li class="daily-card">
+            <p class="daily-card-day">Wednesday</p>
+            <img class="daily-photo" src="assets/img/daily/chicken-biryani.webp" alt="Illustrative Chicken Biryani in a rectangular black single-serving tray" width="320" height="320" loading="lazy" decoding="async"><h3>Chicken Biryani</h3>
+            <p class="daily-price"><strong>$13</strong><span>per serving</span></p>
+          </li>
+          <li class="daily-card">
+            <p class="daily-card-day">Thursday</p>
+            <img class="daily-photo" src="assets/img/daily/chicken-kebab.webp" alt="Illustrative Chicken Kebabs with Rice in a rectangular black single-serving tray" width="320" height="320" loading="lazy" decoding="async"><h3>Chicken Kebabs with Rice</h3>
+            <p class="daily-price"><strong>$12</strong><span>per serving</span></p>
+          </li>
+          <li class="daily-card">
+            <p class="daily-card-day">Friday</p>
+            <img class="daily-photo" src="assets/img/daily/mutton-biryani.webp" alt="Illustrative Mutton Biryani in a rectangular black single-serving tray" width="320" height="320" loading="lazy" decoding="async"><h3>Mutton Biryani</h3>
+            <p class="daily-price"><strong>$16</strong><span>per serving</span></p>
+          </li>
+          <li class="daily-card daily-weekend">
+            <p class="daily-card-day">Saturday</p>
+            <div class="weekend-dishes"><div class="weekend-dish"><img class="daily-photo" src="assets/img/daily/chicken-biryani.webp" alt="Illustrative Chicken Biryani in a rectangular black single-serving tray" width="320" height="320" loading="lazy" decoding="async"><h3>Chicken Biryani</h3><p class="daily-price"><strong>$13</strong><span>per serving</span></p></div><div class="weekend-dish"><img class="daily-photo" src="assets/img/daily/palak-paneer.webp" alt="Illustrative Palak Paneer with Rice in a rectangular black single-serving tray" width="320" height="320" loading="lazy" decoding="async"><h3>Palak Paneer with Rice</h3><p class="daily-price"><strong>$12</strong><span>per serving</span></p></div></div>
+          </li>
+          <li class="daily-card daily-weekend">
+            <p class="daily-card-day">Sunday</p>
+            <div class="weekend-dishes"><div class="weekend-dish"><img class="daily-photo" src="assets/img/daily/mutton-pulao.webp" alt="Illustrative Mutton Pulao in a rectangular black single-serving tray" width="320" height="320" loading="lazy" decoding="async"><h3>Mutton Pulao</h3><p class="daily-price"><strong>$15</strong><span>per serving</span></p></div><div class="weekend-dish"><img class="daily-photo" src="assets/img/daily/chicken-kebab.webp" alt="Illustrative Chicken Kebabs with Rice in a rectangular black single-serving tray" width="320" height="320" loading="lazy" decoding="async"><h3>Chicken Kebabs with Rice</h3><p class="daily-price"><strong>$12</strong><span>per serving</span></p></div></div>
+          </li>
+        </ul>
+        <div class="weekly-notes">
+          <p class="note">Prices are per single serving. Ask the kitchen about portions, ingredients, and dietary needs before ordering.</p>
+          <p class="note">AI-generated menu illustrations. Actual appearance and portions may vary.</p>
         </div>
       </div>
     </section>
     <section id="menu">
       <div class="wrap">
         <div class="section-heading">
-          <p class="eyebrow">02 / What sounds good?</p>
-          <h2>A little of what you love.</h2>
-          <p>Biryani, pulao, and palak paneer come in half and full trays. Chicken kebabs, salads, and desserts come in half trays.
+          <p class="eyebrow">03 / Catering by advance order</p>
+          <h2>Trays for your gathering.</h2>
+          <p>Our full menu is for catering and advance orders, not same-day single servings. Biryani, pulao, and palak paneer come in half and full trays. Chicken kebabs, salads, and desserts come in half trays.
           </p>
         </div>
         <div class="filters" role="group" aria-label="Filter menu"><button type="button" data-filter="all"
@@ -204,16 +246,12 @@
         </div>
         <p class="note">Prices are per tray. Ask the kitchen about portions, ingredients, and dietary needs before ordering.</p>
         <p class="note">AI-generated menu illustrations. Actual appearance and portions may vary.</p>
-        <div class="menu-order">
-          <a class="btn" href="https://www.instagram.com/savorkitchenmke/" target="_blank" rel="noopener noreferrer" aria-label="Open Savor Kitchen MKE on Instagram and tap Message to order (opens in a new tab)">Message to Order &#8599;</a>
-          <p>Pickup only. Open our Instagram profile and tap Message. Send your dishes, tray sizes, quantities, and preferred pickup date. We&rsquo;ll confirm availability, your total, and pickup details before you pay.</p>
-          <div class="confirmed-payment">
-            <p>Already confirmed your order with us?</p>
-            <a class="payment-link" href="/pay" target="_blank" rel="noopener noreferrer" aria-label="Pay for your confirmed order securely with Square (opens in a new tab)">Pay for Confirmed Order &#8599;</a>
-            <p class="payment-note">Pay only after we confirm your order and total. In the order note at checkout, include your name, dishes, tray sizes, quantities, and pickup date and time.</p>
-          </div>
-        </div>
-        <!-- <p id="filter-status" class="note" role="status"></p> -->
+        <aside class="ordering-policy" aria-labelledby="ordering-policy-heading">
+          <h3 id="ordering-policy-heading">Ordering &amp; payment policy</h3>
+          <p>Pickup only. Open our Instagram profile and tap Message. For catering, order in advance with your dishes, tray sizes, quantities, and preferred pickup date. We&rsquo;ll confirm availability, your total, and pickup details before you pay.</p>
+          <p>Pay only after we confirm your order and total. In the order note at checkout, include dishes, serving quantities or tray sizes, and pickup date and time.</p>
+        </aside>
+        <p id="filter-status" class="sr-only" role="status"></p>
         <!-- Agency Credit: SiteCare360 -->
       <div class="agency-credit mt-12 mb-4 flex justify-center">
         <a href="https://sitecare360.com" target="_blank" rel="noreferrer"
