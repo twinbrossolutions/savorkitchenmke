@@ -483,3 +483,33 @@ header .menu-toggle:focus-visible,header #navigation a:focus-visible{outline:2px
 }
 
 .daily-weekend>.daily-card-day{text-align:left}
+
+.catering-offer{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:24px;padding:24px 28px;margin:28px 0;background:#343e30;color:#fff7e8;border-radius:12px}
+.catering-offer .offer-label{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#e7bd8f;margin-bottom:8px;font-weight:600}
+.catering-offer h3{font:400 27px/1.2 Georgia,serif;letter-spacing:-.02em}
+.catering-offer>p{font-size:13px;line-height:1.8;color:#dedfcf}
+.catering-offer strong{color:#fff7e8}
+@media(max-width:600px){.catering-offer{grid-template-columns:minmax(0,1fr);gap:14px;padding:22px 20px}.catering-offer h3{font-size:25px}}
+
+/* Center the complete offer while preserving its label and wording. */
+.catering-offer{grid-template-columns:minmax(0,1fr);text-align:center;gap:12px}
+.catering-offer>div{min-width:0}
+.catering-offer .offer-label{margin-bottom:10px}
+
+@media(max-width:600px){
+ .catering-offer{padding:24px 18px;gap:14px;margin:24px 0;border-radius:12px}
+ .catering-offer .offer-label{font-size:10px;letter-spacing:.1em;margin-bottom:10px}
+ .catering-offer h3{max-width:290px;margin-inline:auto;font-size:26px;line-height:1.2;text-wrap:balance}
+ .catering-offer>p{max-width:320px;margin-inline:auto;font-size:13px;line-height:1.75;text-wrap:pretty}
+ .catering-offer strong{white-space:nowrap}
+}
+
+/* Ordering policy shares the catering offer's forest-green card theme. */
+.ordering-policy{background:#343e30;border:0;border-radius:12px;box-shadow:none;color:#fff7e8;padding:28px 32px;text-align:center}
+.ordering-policy h3{color:#fff7e8;font:400 28px/1.2 Georgia,serif;margin-bottom:18px}
+.ordering-policy p{color:#dedfcf;max-width:850px;margin-inline:auto;font-size:13px;line-height:1.8}
+@media(max-width:600px){.ordering-policy{padding:24px 18px}.ordering-policy h3{font-size:26px;text-wrap:balance}.ordering-policy p{font-size:13px;line-height:1.75;text-wrap:pretty}}
+
+.ordering-policy .policy-label{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#e7bd8f;margin-bottom:10px}
+
+.ordering-policy strong{color:#fff7e8}.ordering-policy .policy-instagram{color:#fff7e8;text-decoration:underline;text-underline-offset:3px;font-size:inherit}
