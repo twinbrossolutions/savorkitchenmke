@@ -481,3 +481,5 @@ header .menu-toggle:focus-visible,header #navigation a:focus-visible{outline:2px
  .mobile-actions{justify-items:center}
  .mobile-actions .mobile-message{width:min(100%,320px)}
 }
+
+.daily-weekend>.daily-card-day{text-align:left}
