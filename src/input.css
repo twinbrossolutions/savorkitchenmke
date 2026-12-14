@@ -513,3 +513,8 @@ header .menu-toggle:focus-visible,header #navigation a:focus-visible{outline:2px
 .ordering-policy .policy-label{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#e7bd8f;margin-bottom:10px}
 
 .ordering-policy strong{color:#fff7e8}.ordering-policy .policy-instagram{color:#fff7e8;text-decoration:underline;text-underline-offset:3px;font-size:inherit}
+
+.tray-serving-guide{text-align:center;font-size:14px;line-height:1.8;color:#594c40;margin:18px auto 0;max-width:620px}
+.tray-serving-guide strong{font-weight:600;color:var(--ink)}
+.tray-serving-guide>span{font-size:12px;color:#756657}
+@media(max-width:600px){.tray-serving-guide{font-size:13px}.tray-serving-guide>span{font-size:11px}}
