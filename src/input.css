@@ -542,3 +542,37 @@ header .menu-toggle:focus-visible,header #navigation a:focus-visible{outline:2px
 }
 
 .blended-restaurant .hero-actions{margin-top:28px}
+
+.daily-card .daily-details h3{min-height:0;margin-bottom:0}
+.daily-card .daily-details .daily-description{margin-top:6px}
+
+@media(max-width:700px){.daily-description .naan-detail{display:block}}
+
+#desserts{padding-top:0}.dessert-cards{max-width:900px;margin:0 auto;display:grid;gap:12px}
+.daily-card.dessert-card{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:20px;align-items:center;min-height:0;padding:16px}
+.daily-card.dessert-card>.daily-photo{grid-column:1;grid-row:1;width:96px;height:96px;object-fit:contain;border-radius:8px}
+.daily-card.dessert-card>.daily-details{grid-column:2;grid-row:1;align-self:center}
+.daily-card.dessert-card>.daily-price{grid-column:3;grid-row:1;margin:0;min-width:110px;align-self:center}
+.dessert-combo{max-width:900px;margin:16px auto 0;text-align:center;font-size:14px;line-height:1.6}.dessert-combo strong{color:var(--red)}
+@media(max-width:600px){
+ .dessert-cards{gap:10px}
+ .daily-card.dessert-card{grid-template-columns:96px minmax(0,1fr);gap:10px 16px;padding:18px 16px}
+ .daily-card.dessert-card>.daily-photo{grid-column:1;grid-row:1/3}
+ .daily-card.dessert-card>.daily-details{grid-column:2;grid-row:1;align-self:end}
+ .daily-card.dessert-card>.daily-price{grid-column:2;grid-row:2;align-self:start;min-width:0}
+ .dessert-combo{padding:16px 18px;border-radius:10px;background:#343e30;color:#fff7e8;font-size:14px;text-wrap:pretty}
+ .dessert-combo strong{color:#f4d1a4;white-space:nowrap}
+}
+
+img{-webkit-user-drag:none}
+
+.header-socials{display:flex;align-items:center;gap:2px;flex-shrink:0}
+.header-social-link{display:inline-flex;align-items:center;justify-content:center;width:40px;height:44px;border-radius:8px;text-decoration:none;flex-shrink:0}
+.header-social-link svg{width:26px;height:26px;display:block}.header-social-link:hover{background:#f5ead7}.header-social-link:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:760px){
+ header .nav .header-socials{position:absolute;right:calc(6% + 50px);top:50%;transform:translateY(-50%);gap:0}
+ header .nav .header-socials .header-instagram{position:static;transform:none;right:auto;top:auto}
+ header .nav .header-socials a{width:36px;height:44px}
+ header .nav .logo{max-width:calc(100% - 166px)}
+ header .nav .logo img{width:100%;height:auto}
+}
