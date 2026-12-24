@@ -313,7 +313,7 @@ header .menu-toggle:focus-visible,header #navigation a:focus-visible{outline:2px
  header #navigation a span{display:none}
 }
 
-.header-instagram{width:44px;height:44px;justify-content:center;flex-shrink:0;border-radius:8px}
+.header-instagram{width:44px;height:44px;justify-content:center;flex-shrink:0;border-radius:8px;translate:-8px}
 .header-instagram svg{width:26px;height:26px}
 .header-instagram:hover{background:#f5ead7}
 .header-instagram:focus-visible{outline:2px solid var(--red);outline-offset:3px}
@@ -337,7 +337,7 @@ header .menu-toggle:focus-visible,header #navigation a:focus-visible{outline:2px
  header #navigation .menu-close{display:flex;align-items:center;justify-content:center;position:absolute;top:max(24px,env(safe-area-inset-top));right:6%;width:48px;height:48px;background:transparent;border:1px solid var(--line);border-radius:8px;color:var(--ink);cursor:pointer}
 }
 
-.weekly-notes{border-top:1px solid var(--line);margin-top:24px}.weekly-notes .note{font-size:11px;color:#756657;margin-top:22px}
+.menu-notes{border-top:1px solid var(--line);margin-top:24px}.menu-notes .note{font-size:11px;color:#756657;margin-top:22px}
 
 /* Desktop weekly menu: one day per row. */
 @media(min-width:901px){
@@ -504,13 +504,13 @@ header .menu-toggle:focus-visible,header #navigation a:focus-visible{outline:2px
  .catering-offer strong{white-space:nowrap}
 }
 
-/* Ordering policy shares the catering offer's forest-green card theme. */
-.ordering-policy{background:#343e30;border:0;border-radius:12px;box-shadow:none;color:#fff7e8;padding:28px 32px;text-align:center}
+/* Match the Message to Order button's background. */
+.ordering-policy{background:var(--red);border:0;border-radius:12px;box-shadow:none;color:#fff7e8;padding:28px 32px;text-align:center}
 .ordering-policy h3{color:#fff7e8;font:400 28px/1.2 Georgia,serif;margin-bottom:18px}
-.ordering-policy p{color:#dedfcf;max-width:850px;margin-inline:auto;font-size:13px;line-height:1.8}
+.ordering-policy p{color:#fff7e8;max-width:850px;margin-inline:auto;font-size:13px;line-height:1.8}
 @media(max-width:600px){.ordering-policy{padding:24px 18px}.ordering-policy h3{font-size:26px;text-wrap:balance}.ordering-policy p{font-size:13px;line-height:1.75;text-wrap:pretty}}
 
-.ordering-policy .policy-label{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#e7bd8f;margin-bottom:10px}
+.ordering-policy .policy-label{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff7e8;margin-bottom:10px}
 
 .ordering-policy strong{color:#fff7e8}.ordering-policy .policy-instagram{color:#fff7e8;text-decoration:underline;text-underline-offset:3px;font-size:inherit}
 
@@ -553,15 +553,13 @@ header .menu-toggle:focus-visible,header #navigation a:focus-visible{outline:2px
 .daily-card.dessert-card>.daily-photo{grid-column:1;grid-row:1;width:96px;height:96px;object-fit:contain;border-radius:8px}
 .daily-card.dessert-card>.daily-details{grid-column:2;grid-row:1;align-self:center}
 .daily-card.dessert-card>.daily-price{grid-column:3;grid-row:1;margin:0;min-width:110px;align-self:center}
-.dessert-combo{max-width:900px;margin:16px auto 0;text-align:center;font-size:14px;line-height:1.6}.dessert-combo strong{color:var(--red)}
+.dessert-combo{max-width:900px;margin:16px auto 0;padding:16px 18px;border-radius:10px;background:#343e30;color:#fff7e8;text-align:center;font-size:14px;line-height:1.6;text-wrap:pretty}.dessert-combo strong{color:#f4d1a4;white-space:nowrap}
 @media(max-width:600px){
  .dessert-cards{gap:10px}
  .daily-card.dessert-card{grid-template-columns:96px minmax(0,1fr);gap:10px 16px;padding:18px 16px}
  .daily-card.dessert-card>.daily-photo{grid-column:1;grid-row:1/3}
  .daily-card.dessert-card>.daily-details{grid-column:2;grid-row:1;align-self:end}
  .daily-card.dessert-card>.daily-price{grid-column:2;grid-row:2;align-self:start;min-width:0}
- .dessert-combo{padding:16px 18px;border-radius:10px;background:#343e30;color:#fff7e8;font-size:14px;text-wrap:pretty}
- .dessert-combo strong{color:#f4d1a4;white-space:nowrap}
 }
 
 img{-webkit-user-drag:none}
